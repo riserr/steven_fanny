@@ -1,0 +1,18 @@
+{
+  "rsvp": [
+    {
+      "name": "Keluarga Besar Medan",
+      "status": "Hadir",
+      "guests": "2 Orang",
+      "message": "Selamat menempuh hidup baru Steven & Fanny Jane! Semoga selalu berbahagia, rukun, dan langgeng selamanya.",
+      "timestamp": "2026-12-08 00:00:00"
+    }
+  ],
+  "settings": {
+    "activePhotoUrl": "",
+    "photoList": [],
+    "activeAudioUrl": "no-place-like-you.mp3",
+    "activeAudioTitle": "Eric Chou - No Place Like You (Default)",
+    "songList": []
+  }
+}

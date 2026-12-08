@@ -1,0 +1,17 @@
+{
+  "whitelist": [
+    {
+      "code": "TEST01",
+      "name": "Keluarga Besar Medan (Contoh)",
+      "maxGuests": 2
+    }
+  ],
+  "rsvp": [],
+  "settings": {
+    "activePhotoUrl": "",
+    "photoList": [],
+    "activeAudioUrl": "no-place-like-you.mp3",
+    "activeAudioTitle": "Eric Chou - No Place Like You (Default)",
+    "songList": []
+  }
+}
